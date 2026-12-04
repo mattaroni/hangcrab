@@ -45,7 +45,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Option to adjust the minimum and maximum wordlength for the secret word.
 - Option to adjust how many lives the player starts with.
 
-[unreleased]: https://github.com/mattaroni/hangcrab/compare/v0.3.0...HEAD
+[unreleased]: https://github.com/mattaroni/hangcrab/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/mattaroni/hangcrab/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/mattaroni/hangcrab/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/mattaroni/hangcrab/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/mattaroni/hangcrab/releases/tag/v0.1.0

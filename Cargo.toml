@@ -2,7 +2,6 @@
 name = "hangcrab"
 version = "0.3.0"
 edition = "2024"
-rust-version = "1.96"
 description = "Rust-powered, CLI implementation of Hangman"
 readme = "README.md"
 repository = "https://github.com/mattaroni/hangcrab"
@@ -10,10 +9,10 @@ license = "MIT"
 publish = false
 
 [dependencies]
-clap = { version = "4.6.1", features = ["derive"] }
-dirs = "6.0.0"
-futures-util = "0.3.32"
-rand = "0.10.1"
-reqwest = { version = "0.13.4", features = ["stream"] }
-thiserror = "2.0.18"
-tokio = { version = "1.52.3", features = ["full"] }
+clap = { version = "4.6.10", features = ["derive"] }
+dirs = "7.0.0"
+futures-util = "0.3.34"
+rand = "0.10.4"
+reqwest = { version = "0.13.5", features = ["stream"] }
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = ["full"] }

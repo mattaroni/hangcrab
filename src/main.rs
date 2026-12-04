@@ -17,7 +17,7 @@ enum Error {
 
 /// Command-line arguments for the application.
 #[derive(Parser, Debug)]
-#[command(version, about)]
+#[command(version, about, name = "Hangman")]
 struct Cli {
     /// Number of starting lives
     #[arg(short, long, default_value_t = 7)]
